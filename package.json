@@ -5,6 +5,8 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
+    "check": "node scripts/check-projects.js",
+    "prebuild": "node scripts/check-projects.js",
     "build": "vite build",
     "lint": "oxlint",
     "preview": "vite preview"
